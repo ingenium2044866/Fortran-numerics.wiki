@@ -1,1 +1,1 @@
-foo page
+![Abbildung 1: Schematische Skizze.](http://imgur.com/uwmiiTZ)
